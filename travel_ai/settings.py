@@ -22,12 +22,9 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-
-    # Third-party apps
+    'travel_core',
     'rest_framework',
-
-    # Your apps
-    'api',
+    'travel_api',
 ]
 
 MIDDLEWARE = [
